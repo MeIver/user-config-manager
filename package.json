@@ -1,0 +1,9 @@
+{
+    "name": "user-config-manager",
+    "version": "1.0.0",
+    "description": "User configuration management system",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    }
+}
